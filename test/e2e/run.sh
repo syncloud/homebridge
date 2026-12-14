@@ -9,9 +9,9 @@ if [ -z "$SPEC" ]; then
   exit 1
 fi
 
-export PLAYWRIGHT_FULL_DOMAIN=bookworm.com
-export PLAYWRIGHT_APP_DOMAIN=homebridge.bookworm.com
-export PLAYWRIGHT_DEVICE_HOST=homebridge.bookworm.com
+export PLAYWRIGHT_FULL_DOMAIN=trixie.com
+export PLAYWRIGHT_APP_DOMAIN=homebridge.trixie.com
+export PLAYWRIGHT_DEVICE_HOST=homebridge.trixie.com
 export PLAYWRIGHT_DEVICE_USER=user
 export PLAYWRIGHT_DEVICE_PASSWORD=Password1
 export PLAYWRIGHT_SSH_USER=root

@@ -3,14 +3,14 @@ local node = '24.9.0-alpine3.21';
 local homebridge_ui = '2025-09-03';
 local homebridge_ui_fork = '5.5.0-syncloud';
 local homebridge_backend = '2.3.1';
-local platform = '26.10.02';
+local platform = '26.12.01';
 local playwright = 'mcr.microsoft.com/playwright:v1.59.1-jammy';
 local store_publisher = 'stable-346';
 local golang = '1.25';
 local python = '3.12-slim-bookworm';
 local debian = 'bookworm-slim';
-local distro_default = 'bookworm';
-local distros = ['bookworm', 'buster'];
+local distro_default = 'trixie';
+local distros = ['trixie', 'bookworm'];
 
 local platform_image(distro) = 'syncloud/platform-' + distro + ':' + platform;
 
